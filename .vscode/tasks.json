@@ -1,0 +1,56 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Salon: локальный сервер (порт 8080)",
+      "type": "shell",
+      "command": "${env:LOCALAPPDATA}\\Programs\\cursor\\resources\\app\\resources\\helpers\\node.exe",
+      "args": ["server.cjs"],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PORT": "8080"
+        }
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "salon-http",
+        "pattern": { "regexp": "^$" },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".",
+          "endsPattern": "Сайт: http://127\\.0\\.0\\.1:8080"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": false
+      }
+    },
+    {
+      "label": "Salon: локальный сервер (node из PATH)",
+      "type": "shell",
+      "command": "node",
+      "args": ["server.cjs"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "salon-http",
+        "pattern": { "regexp": "^$" },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".",
+          "endsPattern": "Сайт: http://127\\.0\\.0\\.1:8080"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": false
+      }
+    }
+  ]
+}

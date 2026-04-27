@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Замените https://luxenails.example на боевой домен (meta, canonical и JSON-LD ниже). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="https://luxenails.example/" />
+    <meta
+      name="description"
+      content="Luxe Nails — премиальная студия маникюра: стерильность, гель-лак, наращивание, дизайн. Запись онлайн, честные цены."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Luxe Nails — студия маникюра" />
+    <meta
+      property="og:description"
+      content="Маникюр и уход премиум-класса. Запись по телефону, WhatsApp или форме на сайте."
+    />
+    <meta property="og:url" content="https://luxenails.example/" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&q=80" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "NailSalon",
+        "name": "Luxe Nails",
+        "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1200&q=80",
+        "url": "https://luxenails.example/",
+        "telephone": "+7-900-123-45-67",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ул. Примерная, 10",
+          "addressLocality": "Москва",
+          "postalCode": "101000",
+          "addressCountry": "RU"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "10:00",
+          "closes": "21:00"
+        },
+        "sameAs": [
+          "https://t.me/luxe_nails_salon",
+          "https://www.instagram.com/luxenails_salon/"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "position": 1,
+            "name": "Маникюр + гель-лак",
+            "price": "2400",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "url": "https://luxenails.example/#prices"
+          },
+          {
+            "@type": "Offer",
+            "position": 2,
+            "name": "Укрепление гелем + выравнивание",
+            "price": "3100",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "url": "https://luxenails.example/#prices"
+          },
+          {
+            "@type": "Offer",
+            "position": 3,
+            "name": "Наращивание / коррекция",
+            "price": "3800",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "url": "https://luxenails.example/#prices"
+          }
+        ]
+      }
+    </script>
+    <title>Luxe Nails — студия маникюра</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;800&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#booking">К записи</a>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <div class="photo-bg" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="glow glow--1" aria-hidden="true"></div>
+    <div class="glow glow--2" aria-hidden="true"></div>
+    <div class="film-grain" aria-hidden="true"></div>
+
+    <header class="header">
+      <div class="header__bar">
+        <a href="#top" class="logo header__logo" aria-label="Luxe Nails — студия маникюра, наверх страницы">
+          <span class="logo__badge">
+            <span class="logo__disc">
+              <span class="logo__words">
+                <span class="logo__line logo__line--top">LUXE</span>
+                <span class="logo__rule logo__rule--muted" aria-hidden="true"></span>
+                <span class="logo__line logo__line--bottom">NAILS</span>
+                <span class="logo__rule logo__rule--accent" aria-hidden="true"></span>
+              </span>
+              <span class="logo__mono" aria-hidden="true">
+                <span class="logo__mono-l">L</span>
+                <span class="logo__mono-n">N</span>
+              </span>
+            </span>
+          </span>
+        </a>
+        <div class="header__bar-end">
+          <div class="header__actions">
+            <a class="header__phone" href="tel:+79001234567">+7 (900) 123-45-67</a>
+            <div class="social" aria-label="Мессенджеры и соцсети">
+              <a
+                href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Luxe%20Nails"
+                class="social__btn social__btn--wa"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Написать в WhatsApp"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+              </a>
+              <a
+                href="https://www.instagram.com/luxenails_salon/"
+                class="social__btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram — профиль Luxe Nails"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://t.me/luxe_nails_salon"
+                class="social__btn"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Написать в Telegram"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"
+                  />
+                </svg>
+              </a>
+            </div>
+            <a href="#booking" class="btn btn--primary">Записаться</a>
+          </div>
+          <button type="button" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <div class="header__nav-row">
+        <div class="header-why-wrap" data-header-why>
+          <button
+            type="button"
+            class="header-why__trigger"
+            id="header-why-btn"
+            data-header-why-toggle
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="header-why-panel"
+          >
+            Почему мы
+            <svg class="header-why__chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+              <path
+                d="M3 4.5L6 7.5L9 4.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <div
+            class="header-why__dropdown"
+            id="header-why-panel"
+            role="region"
+            aria-labelledby="header-why-btn"
+            hidden
+          >
+            <p class="header-why__dropdown-title">Почему выбирают нас</p>
+            <ul class="header-why__list">
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>100% стерильность</span></li>
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>Топ-мастера с опытом</span></li>
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>Стойкость до 3 недель</span></li>
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>Гарантия на покрытие</span></li>
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>Более 400 оттенков</span></li>
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>Уют и приватность</span></li>
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>Онлайн-запись за 1 минуту</span></li>
+              <li><span class="header-why__icon" aria-hidden="true">✦</span><span>Бонусы новым гостям</span></li>
+            </ul>
+          </div>
+        </div>
+        <nav class="nav header__nav" aria-label="Основное меню">
+          <a href="#services">Услуги</a>
+          <a href="#work-gallery">Галерея</a>
+          <a href="#prices">Цены</a>
+          <a href="#booking">Запись</a>
+          <a href="#route">Как добраться</a>
+          <div class="nav-more" data-nav-more>
+            <button
+              type="button"
+              class="nav-more__btn"
+              id="nav-more-btn"
+              data-nav-more-toggle
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-controls="nav-more-panel"
+            >
+              Ещё
+            </button>
+            <div class="nav-more__panel" id="nav-more-panel" role="menu" aria-labelledby="nav-more-btn" hidden>
+              <a href="#first-visit-gift" role="menuitem">Подарок новичкам</a>
+              <a href="#gift-cards" role="menuitem">Подарочный сертификат</a>
+              <a href="#studio-tour" role="menuitem">Студия</a>
+              <a href="#studio-video" role="menuitem">Видео</a>
+              <a href="#master-certs" role="menuitem">Дипломы</a>
+              <a href="#masters" role="menuitem">Мастера</a>
+              <a href="#visit-flow" role="menuitem">Как проходит визит</a>
+              <a href="#quick-book" role="menuitem">Каналы записи</a>
+              <a href="#reviews-tab" role="menuitem">Отзывы</a>
+              <a href="care.html" role="menuitem">Советы и уход</a>
+              <a href="faq.html" role="menuitem">FAQ</a>
+              <a href="cancellation.html" role="menuitem">Отмена визита</a>
+              <a href="#about" role="menuitem">О нас</a>
+              <a href="#privacy" role="menuitem">Персональные данные</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="avail-strip" role="region" aria-label="Ближайшие свободные окна">
+      <div class="avail-strip__inner">
+        <span class="avail-strip__label">Сегодня свободно:</span>
+        <span class="avail-strip__slots">14:30 · 16:00 · 18:30 · 20:00</span>
+        <span class="avail-strip__hint">уточняйте при записи</span>
+        <a class="avail-strip__cta" href="#booking">К форме записи</a>
+      </div>
+    </div>
+
+    <div class="highlights-strip">
+      <div class="highlights-strip__top" aria-hidden="true">
+        <span class="highlights-strip__rule"></span>
+        <span class="highlights-strip__pill">Быстрые разделы</span>
+        <span class="highlights-strip__rule"></span>
+      </div>
+      <nav class="highlights" aria-label="Быстрые разделы">
+        <a class="highlight" href="hits-season.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <path d="M16 4l2.2 6.8H25l-5.8 4.2 2.2 6.8L16 17.6l-5.4 3.9 2.2-6.8L7 10.8h6.8L16 4z" fill="url(#hlg-01)" opacity=".9"/>
+                <defs><linearGradient id="hlg-01" x1="8" y1="4" x2="24" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".5" stop-color="#c5d4ae"/><stop offset="1" stop-color="#6d8a62"/></linearGradient></defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Хиты сезона</span>
+          <span class="highlight__desc">Самые заказываемые покрытия и дизайны этого месяца — то, что выбирают чаще всего.</span>
+        </a>
+        <a class="highlight" href="studio-events.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <path d="M10 18l3 3 9-10" stroke="url(#hlg-02)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M6 10h4M22 10h4M16 6v4" stroke="url(#hlg-02b)" stroke-width="1.8" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="hlg-02" x1="10" y1="10" x2="22" y2="22"><stop stop-color="#ede6d9"/><stop offset="1" stop-color="#87a078"/></linearGradient>
+                  <linearGradient id="hlg-02b" x1="6" y1="6" x2="26" y2="14"><stop stop-color="#b8c896"/><stop offset="1" stop-color="#a8b89a"/></linearGradient>
+                </defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">События</span>
+          <span class="highlight__desc">Дни открытых дверей, мини-мастер-классы и презентации новых коллекций в студии.</span>
+        </a>
+        <a class="highlight" href="offers.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <rect x="10" y="12" width="14" height="12" rx="1" stroke="url(#hlg-03)" stroke-width="1.6" fill="none"/>
+                <path d="M14 12V9h6v3" stroke="url(#hlg-03)" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="16" y="21" text-anchor="middle" fill="url(#hlg-03b)" font-size="11" font-weight="700" font-family="system-ui,sans-serif">%</text>
+                <defs>
+                  <linearGradient id="hlg-03" x1="10" y1="9" x2="24" y2="24"><stop stop-color="#e5ddd0"/><stop offset="1" stop-color="#6d8a62"/></linearGradient>
+                  <linearGradient id="hlg-03b" x1="14" y1="16" x2="18" y2="22"><stop stop-color="#fff"/><stop offset="1" stop-color="#8faa78"/></linearGradient>
+                </defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Успей записаться</span>
+          <span class="highlight__desc">Акции и пакеты недели: выгодная запись на комплекс или парные визиты.</span>
+        </a>
+        <a class="highlight" href="care.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <path d="M16 26c-4-4-8-7.5-8-12a5 5 0 0110 0 5 5 0 0110 0c0 4.5-4 8-8 12z" fill="url(#hlg-04)" opacity=".85"/>
+                <defs><linearGradient id="hlg-04" x1="8" y1="10" x2="24" y2="26"><stop stop-color="#ddd5c5"/><stop offset=".5" stop-color="#aeb89e"/><stop offset="1" stop-color="#7d9470"/></linearGradient></defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Лайфхаки</span>
+          <span class="highlight__desc">Как дольше сохранить покрытие, ухаживать за кутикулой и не травмировать ногти дома.</span>
+        </a>
+        <a class="highlight" href="steril-protocols.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <rect x="8" y="14" width="16" height="10" rx="1" stroke="url(#hlg-05)" stroke-width="1.5" fill="none"/>
+                <path d="M10 14V11h3M19 11h3v3M12 18h2M18 18h2M12 22h8" stroke="url(#hlg-05)" stroke-width="1.3" stroke-linecap="round"/>
+                <defs><linearGradient id="hlg-05" x1="8" y1="11" x2="24" y2="24"><stop stop-color="#d2cab8"/><stop offset="1" stop-color="#9aaa8a"/></linearGradient></defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Протоколы</span>
+          <span class="highlight__desc">Стерильность, одноразовые расходники и обработка инструмента — прозрачно и по стандартам.</span>
+        </a>
+        <a class="highlight" href="new-collections.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <path d="M10 12h8l2 3h6v11H10V12z" stroke="url(#hlg-06)" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M12 16h10M12 20h6" stroke="url(#hlg-06)" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+                <text x="16" y="15" text-anchor="middle" fill="url(#hlg-06b)" font-size="6.5" font-weight="800" font-family="system-ui,sans-serif">NEW</text>
+                <defs>
+                  <linearGradient id="hlg-06" x1="10" y1="12" x2="26" y2="26"><stop stop-color="#e8dfd4"/><stop offset="1" stop-color="#6d8a62"/></linearGradient>
+                  <linearGradient id="hlg-06b" x1="17" y1="11" x2="24" y2="16"><stop stop-color="#fff"/><stop offset="1" stop-color="#a0b090"/></linearGradient>
+                </defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Новинки</span>
+          <span class="highlight__desc">Свежие оттенки, топы, фольга и техники — первыми пробуем на себе, потом предлагаем вам.</span>
+        </a>
+        <a class="highlight" href="collaborations.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <path d="M8 12c0-2 1.8-4 8-4s8 2 8 4v2H8v-2z" fill="url(#hlg-07)" opacity=".9"/>
+                <rect x="10" y="16" width="14" height="8" rx="1" stroke="url(#hlg-07b)" stroke-width="1.5" fill="none"/>
+                <defs>
+                  <linearGradient id="hlg-07" x1="8" y1="8" x2="24" y2="16"><stop stop-color="#e0d8c8"/><stop offset="1" stop-color="#8faa88"/></linearGradient>
+                  <linearGradient id="hlg-07b" x1="10" y1="16" x2="22" y2="24"><stop stop-color="#b8c896"/><stop offset="1" stop-color="#7d9475"/></linearGradient>
+                </defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Коллаборации</span>
+          <span class="highlight__desc">Совместные коллекции с брендами и художниками — эксклюзивные дизайны только у нас.</span>
+        </a>
+        <a class="highlight" href="visit-checklist.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <rect x="9" y="8" width="14" height="18" rx="2" stroke="url(#hlg-08)" stroke-width="1.5"/>
+                <path d="M9 13h14M13 8v-2M21 8v-2" stroke="url(#hlg-08)" stroke-width="1.3" stroke-linecap="round"/>
+                <path d="M13 18h2M17 18h2M13 22h6" stroke="url(#hlg-08)" stroke-width="1.2" stroke-linecap="round" opacity=".85"/>
+                <defs><linearGradient id="hlg-08" x1="9" y1="6" x2="23" y2="26"><stop stop-color="#eee8dd"/><stop offset="1" stop-color="#5c7450"/></linearGradient></defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Перед визитом</span>
+          <span class="highlight__desc">Чек-лист: как подготовить ногти, что лучше не делать накануне и как перенести запись.</span>
+        </a>
+        <a class="highlight" href="care.html#nail-health">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <path d="M16 28C10 22 8 18 8 14a6 6 0 0112-2 6 6 0 0112 2c0 4-2 8-8 14" stroke="url(#hlg-09)" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M16 12v6M13 15h6" stroke="url(#hlg-09b)" stroke-width="1.3" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="hlg-09" x1="8" y1="10" x2="26" y2="28"><stop stop-color="#dccfbe"/><stop offset="1" stop-color="#7a9e72"/></linearGradient>
+                  <linearGradient id="hlg-09b" x1="13" y1="12" x2="19" y2="18"><stop stop-color="#fff"/><stop offset="1" stop-color="#9aaa8c"/></linearGradient>
+                </defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">Здоровье ногтей</span>
+          <span class="highlight__desc">Укрепление, восстановление после снятия и мягкие протоколы для тонкой пластины.</span>
+        </a>
+        <a class="highlight" href="about-studio.html">
+          <span class="highlight__ring" aria-hidden="true">
+            <span class="highlight__glass">
+              <svg class="highlight__icon" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="14" r="5" stroke="url(#hlg-10)" stroke-width="1.5"/>
+                <path d="M10 24c1.2-3 3.5-5 6-5s4.8 2 6 5" stroke="url(#hlg-10)" stroke-width="1.5" stroke-linecap="round"/>
+                <defs><linearGradient id="hlg-10" x1="10" y1="8" x2="22" y2="24"><stop stop-color="#dbd2c0"/><stop offset="1" stop-color="#7a9070"/></linearGradient></defs>
+              </svg>
+            </span>
+          </span>
+          <span class="highlight__label">О студии</span>
+          <span class="highlight__desc">Команда Luxe Nails, атмосфера пространства и принципы, по которым мы работаем каждый день.</span>
+        </a>
+      </nav>
+    </div>
+
+    <main>
+      <section class="hero" id="booking">
+        <div class="hero__content">
+          <p class="badge">Премиальная студия маникюра</p>
+          <h1 class="hero__title">
+            Идеальный маникюр и профессиональный уход в вашем городе
+          </h1>
+          <p class="hero__slogan">
+            Чистая работа, стойкий результат, уверенность каждый день.
+          </p>
+          <p class="hero__lead">
+            Здоровье ногтей, стойкое покрытие и дизайн без компромиссов. Работаем
+            в стерильных условиях с материалами премиум-класса — вы выходите с
+            салона уверенной в результате на две недели вперёд.
+          </p>
+
+          <aside class="lead-magnet glass-panel" id="first-visit-gift" aria-labelledby="lead-magnet-title">
+            <div class="lead-magnet__head">
+              <span class="lead-magnet__tag">Только при первой записи</span>
+              <h2 class="lead-magnet__title" id="lead-magnet-title">Подарок за первый визит</h2>
+              <p class="lead-magnet__intro">
+                Заберите приветственный пакет: скидка на комплекс и мини-уход в подарок. Укажите телефон —
+                покажем промокод и напомним условия перед визитом.
+              </p>
+            </div>
+            <ul class="lead-magnet__perks">
+              <li>
+                <span class="lead-magnet__check" aria-hidden="true">✓</span>
+                <strong>−15%</strong> на комплекс «классический маникюр + гель-лак»
+              </li>
+              <li>
+                <span class="lead-magnet__check" aria-hidden="true">✓</span>
+                <strong>Экспресс-SPA для рук</strong> (питательная маска, 10 минут) — в подарок к процедуре
+              </li>
+              <li>
+                <span class="lead-magnet__check" aria-hidden="true">✓</span>
+                Снятие старого покрытия <strong>бесплатно</strong>, если делаете новое в тот же день
+              </li>
+            </ul>
+            <div class="lead-magnet__code-block">
+              <span class="lead-magnet__code-label">Промокод</span>
+              <div class="lead-magnet__code-row">
+                <code class="lead-magnet__code" id="lead-promo-code">HELLO-LUXE</code>
+                <button type="button" class="btn btn--ghost lead-magnet__copy" data-copy-promo aria-label="Скопировать промокод">
+                  Скопировать
+                </button>
+              </div>
+              <p class="lead-magnet__code-hint">Назовите код администратору или укажите в заявке ниже — мы закрепим подарок за вашим номером.</p>
+            </div>
+            <form class="lead-magnet__form" data-lead-magnet action="#" method="post">
+              <p class="lead-magnet__form-title">Получить напоминание и условия</p>
+              <div class="lead-magnet__fields">
+                <label class="sr-only" for="lead-name">Имя</label>
+                <input
+                  id="lead-name"
+                  name="lead-name"
+                  class="cta-form__input"
+                  type="text"
+                  autocomplete="given-name"
+                  placeholder="Как к вам обращаться"
+                  required
+                />
+                <label class="sr-only" for="lead-phone">Телефон</label>
+                <input
+                  id="lead-phone"
+                  name="lead-phone"
+                  class="cta-form__input"
+                  type="tel"
+                  autocomplete="tel"
+                  placeholder="+7 (___) ___-__-__"
+                  required
+                />
+              </div>
+              <label class="lead-magnet__consent">
+                <input type="checkbox" name="lead-consent" required />
+                <span
+                  >Я согласен(-на) на
+                  <a href="#privacy">обработку персональных данных</a> и на получение сообщения с условиями акции.</span
+                >
+              </label>
+              <button type="submit" class="btn btn--primary lead-magnet__submit">Забрать подарок</button>
+              <p class="lead-magnet__fineprint">
+                Акция для новых гостей, один раз на человека. Не суммируется с другими спецпредложениями.
+                Промокод действует 45 дней с момента заявки.
+              </p>
+            </form>
+            <div class="lead-magnet__thanks" data-lead-thanks hidden role="status" aria-live="polite">
+              <p class="lead-magnet__thanks-title">Спасибо!</p>
+              <p class="lead-magnet__thanks-text">
+                Ваш промокод: <strong class="lead-magnet__thanks-code">HELLO-LUXE</strong>. Перед визитом можно оформить удобное время в форме записи на этой странице или в мессенджере.
+              </p>
+            </div>
+          </aside>
+
+          <form class="cta-form cta-form--stack" action="#" method="post" data-booking-form>
+            <fieldset class="cta-form__fieldset">
+              <legend class="cta-form__legend">Услуга и время</legend>
+              <div class="cta-form__row cta-form__row--2">
+                <label class="sr-only" for="service">Услуга</label>
+                <select id="service" name="service" class="cta-form__input" required>
+                  <option value="">Выберите услугу</option>
+                  <option>Маникюр + гель-лак</option>
+                  <option>Наращивание / коррекция</option>
+                  <option>Педикюр</option>
+                  <option>SPA-уход для рук</option>
+                  <option>Дизайн / наклейки</option>
+                  <option>Другое — уточню в сообщении</option>
+                </select>
+                <label class="sr-only" for="booking-slot">Свободный слот</label>
+                <select id="booking-slot" name="slot" class="cta-form__input" required data-booking-slot>
+                  <option value="">Сначала выберите дату</option>
+                </select>
+              </div>
+            </fieldset>
+            <fieldset class="cta-form__fieldset">
+              <legend class="cta-form__legend">Мастер и дата</legend>
+              <div class="cta-form__row cta-form__row--2">
+                <label class="sr-only" for="master">Мастер</label>
+                <select id="master" name="master" class="cta-form__input">
+                  <option value="">Выберите мастера</option>
+                  <option>Анна Морозова</option>
+                  <option>Мария Соловьёва</option>
+                  <option>Виктория Леонова</option>
+                  <option>Елена Воронова</option>
+                  <option>Дарья Крылова</option>
+                  <option>Любой свободный мастер</option>
+                </select>
+                <label class="sr-only" for="visit-date">Дата</label>
+                <input id="visit-date" class="cta-form__input" type="date" name="visit-date" required data-booking-date />
+              </div>
+            </fieldset>
+            <div class="cta-form__consent-block">
+              <label class="cta-form__consent">
+                <input type="checkbox" name="booking-consent" required />
+                <span
+                  >Согласен(-на) на
+                  <a href="#privacy">обработку персональных данных</a> для связи по заявке на запись.</span
+                >
+              </label>
+              <label class="cta-form__consent">
+                <input type="checkbox" name="subscribe-telegram" data-booking-subscribe />
+                <span>Подписаться на уведомления в Telegram (подтверждение записи и напоминания).</span>
+              </label>
+            </div>
+            <div class="cta-form__row cta-form__row--2">
+              <label class="sr-only" for="phone">Ваш телефон</label>
+              <input
+                id="phone"
+                class="cta-form__input"
+                type="tel"
+                name="phone"
+                placeholder="+7 (___) ___-__-__"
+                autocomplete="tel"
+                required
+              />
+              <button type="submit" class="btn btn--primary cta-form__btn">
+                <svg class="btn__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                Отправить заявку
+              </button>
+            </div>
+            <p class="cta-form__hint cta-form__hint--status" data-booking-status aria-live="polite"></p>
+            <p class="cta-form__hint">
+              Или напишите нам:
+              <a
+                href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Luxe%20Nails"
+                target="_blank"
+                rel="noopener noreferrer"
+                >WhatsApp</a
+              >
+              ·
+              <a href="https://t.me/luxe_nails_salon" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </p>
+          </form>
+
+          <div class="trust">
+            <div class="trust__avatar" role="img" aria-label="Ведущий мастер студии"></div>
+            <blockquote class="trust__quote">
+              <p>
+                «Каждая клиентка уходит с ногтями, которыми хочется гордиться. Я
+                лично контролирую стерильность и технику в каждом кресле.»
+              </p>
+              <footer>— Анна Морозова, основательница Luxe Nails</footer>
+            </blockquote>
+          </div>
+
+          <div class="kpi-strip" aria-label="Ключевые показатели студии">
+            <article class="kpi-card">
+              <p class="kpi-card__value" data-countup="4.9">0</p>
+              <p class="kpi-card__label">Средняя оценка</p>
+            </article>
+            <article class="kpi-card">
+              <p class="kpi-card__value" data-countup="400" data-countup-suffix="+">0</p>
+              <p class="kpi-card__label">Оттенков в палитре</p>
+            </article>
+            <article class="kpi-card">
+              <p class="kpi-card__value" data-countup="100" data-countup-suffix="%">0</p>
+              <p class="kpi-card__label">Стерильность протокола</p>
+            </article>
+          </div>
+
+          <ul class="features" id="services">
+            <li>
+              <span class="features__check" aria-hidden="true">✓</span>
+              Стерильная обработка инструментов
+            </li>
+            <li>
+              <span class="features__check" aria-hidden="true">✓</span>
+              Покрытия и гель-системы премиум-класса
+            </li>
+            <li>
+              <span class="features__check" aria-hidden="true">✓</span>
+              Гарантия стойкости до 14 дней
+            </li>
+            <li>
+              <span class="features__check" aria-hidden="true">✓</span>
+              Индивидуальный подбор формы и длины
+            </li>
+          </ul>
+          <p class="brands-note">
+            Работаем с материалами премиальных брендов — подберём систему под вашу пластину и образ жизни.
+          </p>
+        </div>
+
+        <div class="hero__visual" id="portfolio" data-tilt-card>
+          <div class="slider" data-slider>
+            <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Предыдущий слайд">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </button>
+            <div class="slider__viewport">
+              <article class="slide is-active" data-slide="0">
+                <div class="slide__image slide__image--1"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Трендовый дизайн</span>
+                  <h2 class="slide__title">Мрамор с поталью</h2>
+                  <p class="slide__desc">Нежная палитра и золотые акценты для особого выхода.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+              <article class="slide" data-slide="1">
+                <div class="slide__image slide__image--2"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Классика</span>
+                  <h2 class="slide__title">Френч с мягкой линией улыбки</h2>
+                  <p class="slide__desc">Аккуратная архитектура и идеальная геометрия.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+              <article class="slide" data-slide="2">
+                <div class="slide__image slide__image--3"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Минимализм</span>
+                  <h2 class="slide__title">Монохром и матовый топ</h2>
+                  <p class="slide__desc">Строгий стиль для офиса и повседневности.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+              <article class="slide" data-slide="3">
+                <div class="slide__image slide__image--4"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Нюд</span>
+                  <h2 class="slide__title">Молочная база и мягкий блик</h2>
+                  <p class="slide__desc">Универсальный оттенок под любой дресс-код.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+              <article class="slide" data-slide="4">
+                <div class="slide__image slide__image--5"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Длина</span>
+                  <h2 class="slide__title">Аккуратная форма и блестящий топ</h2>
+                  <p class="slide__desc">Баланс длины и комфорта в повседневных задачах.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+              <article class="slide" data-slide="5">
+                <div class="slide__image slide__image--6"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Дизайн</span>
+                  <h2 class="slide__title">Градиент и лёгкий мерцающий акцент</h2>
+                  <p class="slide__desc">Для вечера — без перегруза узором.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+              <article class="slide" data-slide="6">
+                <div class="slide__image slide__image--7"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Лунный</span>
+                  <h2 class="slide__title">Контрастная улыбка и чистая кутикула</h2>
+                  <p class="slide__desc">Современная классика с акцентом на линию.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+              <article class="slide" data-slide="7">
+                <div class="slide__image slide__image--8"></div>
+                <div class="slide__overlay">
+                  <span class="slide__tag">Тёплый тон</span>
+                  <h2 class="slide__title">Карамельное покрытие и уход</h2>
+                  <p class="slide__desc">Тон под золотые украшения и загорелую кожу.</p>
+                  <a href="#work-gallery" class="btn btn--ghost">Смотреть галерею</a>
+                </div>
+              </article>
+            </div>
+            <button type="button" class="slider__arrow slider__arrow--next" aria-label="Следующий слайд">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </button>
+            <div class="slider__dots" role="tablist" aria-label="Слайды портфолио"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work-gallery" data-gallery-filters data-reveal="from-left">
+        <div class="section__inner">
+          <p class="section__eyebrow">Портфолио</p>
+          <h2 class="section__title">Галерея работ</h2>
+          <p class="section__subtitle">
+            Примеры из портфолио мастеров. Фото клиентов публикуем только с согласия.
+          </p>
+          <div class="gallery-filters" role="group" aria-label="Фильтр по типу работы">
+            <button type="button" class="gallery-filter is-active" data-gallery-filter="all" aria-pressed="true">Все</button>
+            <button type="button" class="gallery-filter" data-gallery-filter="french" aria-pressed="false">Френч</button>
+            <button type="button" class="gallery-filter" data-gallery-filter="extension" aria-pressed="false">Наращивание</button>
+            <button type="button" class="gallery-filter" data-gallery-filter="design" aria-pressed="false">Дизайн</button>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="design" tabindex="0" role="button" aria-label="Открыть фото: Мрамор и поталь">
+              <div class="gallery-item__img gallery-item__img--1"></div>
+              <figcaption>Мрамор и поталь</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="french" tabindex="0" role="button" aria-label="Открыть фото: Классический френч">
+              <div class="gallery-item__img gallery-item__img--2"></div>
+              <figcaption>Классический френч</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="extension" tabindex="0" role="button" aria-label="Открыть фото: Наращивание, миндаль">
+              <div class="gallery-item__img gallery-item__img--3"></div>
+              <figcaption>Наращивание, миндаль</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="design" tabindex="0" role="button" aria-label="Открыть фото: Минималистичный принт">
+              <div class="gallery-item__img gallery-item__img--4"></div>
+              <figcaption>Минималистичный принт</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="french" tabindex="0" role="button" aria-label="Открыть фото: Френч лунный">
+              <div class="gallery-item__img gallery-item__img--5"></div>
+              <figcaption>Френч лунный</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="extension" tabindex="0" role="button" aria-label="Открыть фото: Коррекция, квадрат">
+              <div class="gallery-item__img gallery-item__img--6"></div>
+              <figcaption>Коррекция, квадрат</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="design" tabindex="0" role="button" aria-label="Открыть фото: Фольга и втирка">
+              <div class="gallery-item__img gallery-item__img--7"></div>
+              <figcaption>Фольга и втирка</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="french" tabindex="0" role="button" aria-label="Открыть фото: Нюдовый френч">
+              <div class="gallery-item__img gallery-item__img--8"></div>
+              <figcaption>Нюдовый френч</figcaption>
+            </figure>
+            <figure class="gallery-item" data-gallery-item data-gallery-open data-category="design" tabindex="0" role="button" aria-label="Открыть фото: Градиент">
+              <div class="gallery-item__img gallery-item__img--9"></div>
+              <figcaption>Градиент</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dim" id="before-after" data-reveal="from-right">
+        <div class="section__inner section__inner--narrow">
+          <p class="section__eyebrow">Наглядно</p>
+          <h2 class="section__title">До / После</h2>
+          <p class="section__subtitle">
+            Визуальный пример: слева — исходное состояние, справа — результат после процедуры и ухода.
+          </p>
+          <div class="ba-slider" data-ba-slider>
+            <div class="ba-slider__base ba-slider__img--before"></div>
+            <div class="ba-slider__overlay ba-slider__img--after" data-ba-overlay></div>
+            <input class="ba-slider__range" type="range" min="0" max="100" value="52" aria-label="Сравнение до и после" data-ba-range />
+            <span class="ba-slider__handle" aria-hidden="true" data-ba-handle></span>
+            <span class="ba-slider__label ba-slider__label--before">До</span>
+            <span class="ba-slider__label ba-slider__label--after">После</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dim" id="gallery-reviews" aria-labelledby="gallery-reviews-title" data-reveal="from-left">
+        <div class="section__inner">
+          <p class="section__eyebrow">Отзывы</p>
+          <h2 class="section__title" id="gallery-reviews-title">Что говорят гости</h2>
+          <p class="section__subtitle">
+            Два отзыва в потоке страницы — остальные откройте в панели справа.
+          </p>
+          <div class="gallery-reviews-grid">
+            <blockquote class="review-snippet" cite="#reviews-tab">
+              <p class="review-snippet__stars" aria-hidden="true">★★★★★</p>
+              <p class="review-snippet__text">
+                «Покрытие ровное, без наплывов — 16 дней держится. Записали в тот же день.»
+              </p>
+              <footer class="review-snippet__meta">Екатерина · гель-лак · янв. 2026</footer>
+            </blockquote>
+            <blockquote class="review-snippet" cite="#reviews-tab">
+              <p class="review-snippet__stars" aria-hidden="true">★★★★★</p>
+              <p class="review-snippet__text">
+                «Очень чисто: инструмент при мне, расходники одноразовые — для меня это важно.»
+              </p>
+              <footer class="review-snippet__meta">Наталья · комби-маникюр · март 2026</footer>
+            </blockquote>
+          </div>
+          <p class="gallery-reviews__more">
+            <button type="button" class="btn btn--ghost" data-reviews-open>Смотреть все отзывы</button>
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="prices" data-reveal="from-right">
+        <div class="section__inner">
+          <p class="section__eyebrow">Прайс</p>
+          <h2 class="section__title">Популярные услуги</h2>
+          <p class="section__subtitle">
+            Честные цены без скрытых доплат. Уточните стоимость сложного дизайна у администратора.
+          </p>
+          <p class="prices-download">
+            <a class="btn btn--ghost prices-download__btn" href="assets/price-list.pdf" download="Luxe-Nails-prajs.pdf"
+              >Скачать прайс PDF</a
+            >
+            <span class="prices-download__hint">одним файлом — удобно переслать в чат</span>
+          </p>
+          <ul class="price-list">
+            <li>
+              <span>Маникюр + покрытие гель-лак <span class="price-badge">Хит</span></span><span>от 2 400 ₽</span>
+            </li>
+            <li><span>Укрепление гелем + выравнивание</span><span>от 3 100 ₽</span></li>
+            <li><span>Наращивание / коррекция длины</span><span>от 3 800 ₽</span></li>
+            <li><span>SPA-уход для рук (маска + массаж)</span><span>от 1 100 ₽</span></li>
+            <li><span>Авторский дизайн (комплекс)</span><span>от 1 200 ₽</span></li>
+          </ul>
+          <details class="price-full">
+            <summary class="price-full__summary">Открыть полный прайс</summary>
+            <ul class="price-full__list">
+              <li><span>Снятие чужого материала</span><span>от 500 ₽</span></li>
+              <li><span>Укрепление гелем</span><span>от 1 200 ₽</span></li>
+              <li><span>Мужской маникюр</span><span>от 1 700 ₽</span></li>
+              <li><span>Экспресс-педикюр</span><span>от 2 900 ₽</span></li>
+              <li><span>Ремонт одного ногтя</span><span>от 250 ₽</span></li>
+            </ul>
+          </details>
+        </div>
+      </section>
+
+      <section class="section section--dim" id="gift-cards" data-reveal="from-left">
+        <div class="section__inner">
+          <p class="section__eyebrow">Для гостей</p>
+          <h2 class="section__title">Подарочный сертификат и постоянным гостям</h2>
+          <p class="section__subtitle">
+            Оформим сумму или услугу, красивый конверт или электронный вариант. Бонусы для тех, кто возвращается — без перегруза акциями.
+          </p>
+          <div class="quick-book-grid">
+            <div class="quick-book-card">
+              <h3 class="quick-book-card__title">Подарочный сертификат</h3>
+              <p class="quick-book-card__text">
+                Подберите номинал или пакет «маникюр + покрытие». Пластик или PDF на e-mail — как удобнее одариваемому. Срок действия и условия согласуем при покупке.
+              </p>
+              <a
+                class="btn btn--ghost quick-book-card__btn"
+                href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%20Luxe%20Nails"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Заказать в WhatsApp</a
+              >
+            </div>
+            <div class="quick-book-card" id="loyalty">
+              <h3 class="quick-book-card__title">Постоянным гостям</h3>
+              <p class="quick-book-card__text">
+                После третьего визита в течение 6 месяцев — скидка <strong>10%</strong> на классический маникюр с покрытием или укрепление. Назовите промокод администратору:
+                <code class="loyalty-code">BACK-LUXE</code>
+              </p>
+              <a class="quick-book-card__btn" href="#booking">Записаться с бонусом</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="masters" data-reveal="from-right">
+        <div class="section__inner">
+          <p class="section__eyebrow">Команда</p>
+          <h2 class="section__title">Мастера</h2>
+          <p class="section__subtitle">
+            Команда на месте — с опытом и узкой специализацией. Фото условные, лица совпадают с записями в дипломах.
+          </p>
+          <div class="masters-grid">
+            <article class="master-card">
+              <div class="master-card__photo-wrap">
+                <img
+                  class="master-card__photo"
+                  src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=320&q=80"
+                  width="160"
+                  height="160"
+                  alt="Портрет мастера Анны Морозовой"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="master-card__name">Анна Морозова</h3>
+              <p class="master-card__tenure">Стаж 8 лет · основательница</p>
+              <p class="master-card__focus">Сложные покрытия, восстановление пластины, контроль стерильности в зале.</p>
+            </article>
+            <article class="master-card">
+              <div class="master-card__photo-wrap">
+                <img
+                  class="master-card__photo"
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=320&q=80"
+                  width="160"
+                  height="160"
+                  alt="Портрет мастера Марии Соловьёвой"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="master-card__name">Мария Соловьёва</h3>
+              <p class="master-card__tenure">Стаж 6 лет</p>
+              <p class="master-card__focus">Френч и минимализм, тонкая линия, аккуратный дизайн «как на референсе».</p>
+            </article>
+            <article class="master-card">
+              <div class="master-card__photo-wrap">
+                <img
+                  class="master-card__photo"
+                  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=320&q=80"
+                  width="160"
+                  height="160"
+                  alt="Портрет мастера Виктории Леоновой"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="master-card__name">Виктория Леонова</h3>
+              <p class="master-card__tenure">Стаж 5 лет</p>
+              <p class="master-card__focus">Наращивание и коррекция, подбор формы под тип кисти и образ жизни.</p>
+            </article>
+            <article class="master-card">
+              <div class="master-card__photo-wrap">
+                <img
+                  class="master-card__photo"
+                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=320&q=80"
+                  width="160"
+                  height="160"
+                  alt="Портрет мастера Елены Вороновой"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="master-card__name">Елена Воронова</h3>
+              <p class="master-card__tenure">Стаж 4 года</p>
+              <p class="master-card__focus">Педикюр и SPA-уход за стопами, щадящие протоколы и стойкое покрытие.</p>
+            </article>
+            <article class="master-card">
+              <div class="master-card__photo-wrap">
+                <img
+                  class="master-card__photo"
+                  src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=320&q=80"
+                  width="160"
+                  height="160"
+                  alt="Портрет мастера Дарьи Крыловой"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="master-card__name">Дарья Крылова</h3>
+              <p class="master-card__tenure">Стаж 3 года</p>
+              <p class="master-card__focus">Аппаратный маникюр без перегруза, быстрый аккуратный классический сервис.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dim" id="studio-tour" data-reveal="from-left">
+        <div class="section__inner">
+          <p class="section__eyebrow">Интерьер</p>
+          <h2 class="section__title">Наше пространство</h2>
+          <p class="section__subtitle">
+            Светлые кресла, стерильные зоны и спокойная атмосфера — приходите на кофе и консультацию без обязательной записи на процедуру.
+          </p>
+          <div class="studio-grid">
+            <figure class="studio-card">
+              <div class="studio-card__img studio-card__img--1" role="img" aria-label="Зона маникюра с креслами"></div>
+              <figcaption>Рабочие места мастеров</figcaption>
+            </figure>
+            <figure class="studio-card">
+              <div class="studio-card__img studio-card__img--2" role="img" aria-label="Стойка администратора"></div>
+              <figcaption>Ресепшн и выбор оттенков</figcaption>
+            </figure>
+            <figure class="studio-card">
+              <div class="studio-card__img studio-card__img--3" role="img" aria-label="Зона ожидания"></div>
+              <figcaption>Зона ожидания</figcaption>
+            </figure>
+            <figure class="studio-card">
+              <div class="studio-card__img studio-card__img--4" role="img" aria-label="Стерилизационная зона"></div>
+              <figcaption>Стерилизация и хранение инструмента</figcaption>
+            </figure>
+            <figure class="studio-card">
+              <div class="studio-card__img studio-card__img--5" role="img" aria-label="Детали интерьера"></div>
+              <figcaption>Детали интерьера</figcaption>
+            </figure>
+            <figure class="studio-card">
+              <div class="studio-card__img studio-card__img--6" role="img" aria-label="Кабинет с дневным светом"></div>
+              <figcaption>Естественный свет у окон</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="studio-video" data-reveal="from-right">
+        <div class="section__inner section__inner--narrow">
+          <p class="section__eyebrow">Видео</p>
+          <h2 class="section__title">15–30 секунд: студия или «до/после»</h2>
+          <p class="section__subtitle">
+            Ниже — короткий фрагмент атмосферы студии (пример с YouTube). Результаты работ без спешки смотрите в
+            <a href="#work-gallery">галерее</a>. Своё видео подставьте в плеер или во вкладку VK.
+          </p>
+          <div class="video-tabs" data-video-tabs>
+            <div class="video-tabs__bar" role="tablist" aria-label="Источник видео">
+              <button
+                type="button"
+                class="video-tabs__tab is-active"
+                role="tab"
+                aria-selected="true"
+                aria-controls="studio-video-panel-yt"
+                id="studio-video-tab-yt"
+                data-video-tab="yt"
+              >
+                YouTube
+              </button>
+              <button
+                type="button"
+                class="video-tabs__tab"
+                role="tab"
+                aria-selected="false"
+                aria-controls="studio-video-panel-vk"
+                id="studio-video-tab-vk"
+                data-video-tab="vk"
+              >
+                VK Видео
+              </button>
+            </div>
+            <div
+              class="video-tabs__panel is-active"
+              role="tabpanel"
+              id="studio-video-panel-yt"
+              aria-labelledby="studio-video-tab-yt"
+              data-video-panel="yt"
+            >
+              <div class="video-embed">
+                <iframe
+                  class="video-embed__frame"
+                  src="https://www.youtube-nocookie.com/embed/S1i2rMi7gd4?start=0&amp;end=30&amp;rel=0&amp;modestbranding=1"
+                  title="Короткий ролик атмосферы nail-студии — пример для Luxe Nails"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                  loading="lazy"
+                ></iframe>
+              </div>
+              <p class="video-embed__note">
+                Не открывается встроенный плеер?
+                <a href="https://www.youtube.com/watch?v=S1i2rMi7gd4" target="_blank" rel="noopener noreferrer">Смотреть на YouTube</a>
+                — замените ID и параметры <code class="video-embed__code">start</code>/<code class="video-embed__code">end</code> под длину вашего ролика.
+              </p>
+            </div>
+            <div
+              class="video-tabs__panel"
+              role="tabpanel"
+              id="studio-video-panel-vk"
+              aria-labelledby="studio-video-tab-vk"
+              data-video-panel="vk"
+              hidden
+            >
+              <div class="video-embed video-embed--vk-wrap">
+                <iframe
+                  class="video-embed__frame"
+                  id="studio-video-vk-frame"
+                  title="Короткое видео Luxe Nails (VK Видео)"
+                  allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                  loading="lazy"
+                  data-vk-embed-frame
+                ></iframe>
+                <div class="video-embed__vk-placeholder" data-vk-placeholder>
+                  <p class="video-embed__vk-placeholder-text">
+                    Вставьте код из VK: <strong>Поделиться</strong> → <strong>Экспортировать</strong> — скопируйте URL из атрибута
+                    <code class="video-embed__code">src</code> и задайте его в
+                    <code class="video-embed__code">site-brain.js</code> →
+                    <code class="video-embed__code">embeds.vkVideoSrc</code>.
+                  </p>
+                </div>
+              </div>
+              <p class="video-embed__note">
+                Домен в ссылке может быть <code class="video-embed__code">vk.com</code> или <code class="video-embed__code">vkvideo.ru</code> — оба подходят для <code class="video-embed__code">iframe</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dim" id="master-certs" data-reveal="from-left">
+        <div class="section__inner">
+          <p class="section__eyebrow">Дипломы</p>
+          <h2 class="section__title">Обучение и сертификаты</h2>
+          <p class="section__subtitle">
+            У каждого направления есть подтверждение — без «стены из рамок». Ниже условные миниатюры; живое фото или PDF вышлем в один тап.
+          </p>
+          <ul class="cert-grid" role="list">
+            <li class="cert-card">
+              <div class="cert-card__media">
+                <img
+                  class="cert-card__photo"
+                  src="assets/cert-thumb.svg"
+                  width="160"
+                  height="96"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <p class="cert-card__get">
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20%D1%84%D0%BE%D1%82%D0%BE%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%20%28%D1%81%D0%BA%D0%B0%D0%BD%29%3A%20%D0%A1%D1%82%D0%B5%D1%80%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B8%20%D1%81%D0%B0%D0%BD%D0%B8%D1%82%D0%B0%D1%80%D0%B8%D1%8F%20%D0%B2%20nail-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%B5%2C%20%D0%90%D0%BD%D0%BD%D0%B0%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%202024"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Фото</a
+                  >
+                  <span class="cert-card__get-sep" aria-hidden="true">·</span>
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20PDF%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%3A%20%D0%A1%D1%82%D0%B5%D1%80%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%B8%20%D1%81%D0%B0%D0%BD%D0%B8%D1%82%D0%B0%D1%80%D0%B8%D1%8F%20%D0%B2%20nail-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%B5"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >PDF</a
+                  >
+                </p>
+              </div>
+              <p class="cert-card__title">Стерильность и санитария в nail-сервисе</p>
+              <p class="cert-card__meta">Анна Морозова · очно-заочный курс · 2024</p>
+            </li>
+            <li class="cert-card">
+              <div class="cert-card__media">
+                <img
+                  class="cert-card__photo"
+                  src="assets/cert-thumb.svg"
+                  width="160"
+                  height="96"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <p class="cert-card__get">
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20%D1%84%D0%BE%D1%82%D0%BE%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%3A%20%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BD%D0%B8%D0%BA%D1%8E%D1%80%20%D0%B8%20e-file%2C%20%D0%9C%D0%B0%D1%80%D0%B8%D1%8F%20%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%D0%B0%202023"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Фото</a
+                  >
+                  <span class="cert-card__get-sep" aria-hidden="true">·</span>
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20PDF%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%3A%20%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BD%D0%B8%D0%BA%D1%8E%D1%80%20%D0%B8%20e-file"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >PDF</a
+                  >
+                </p>
+              </div>
+              <p class="cert-card__title">Аппаратный маникюр и работа с e-file</p>
+              <p class="cert-card__meta">Мария Соловьёва · интенсив 40 ч · 2023</p>
+            </li>
+            <li class="cert-card">
+              <div class="cert-card__media">
+                <img
+                  class="cert-card__photo"
+                  src="assets/cert-thumb.svg"
+                  width="160"
+                  height="96"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <p class="cert-card__get">
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20%D1%84%D0%BE%D1%82%D0%BE%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%3A%20%D0%9D%D0%B0%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B3%D0%B5%D0%BB%D0%B5%D0%BC%2C%20%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F%20%D0%9B%D0%B5%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%202025"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Фото</a
+                  >
+                  <span class="cert-card__get-sep" aria-hidden="true">·</span>
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20PDF%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%3A%20%D0%9D%D0%B0%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BA%D0%BE%D1%80%D1%80%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%B3%D0%B5%D0%BB%D0%B5%D0%BC"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >PDF</a
+                  >
+                </p>
+              </div>
+              <p class="cert-card__title">Наращивание и коррекция гелевой системой</p>
+              <p class="cert-card__meta">Виктория Леонова · сертификат бренда-партнёра · 2025</p>
+            </li>
+            <li class="cert-card">
+              <div class="cert-card__media">
+                <img
+                  class="cert-card__photo"
+                  src="assets/cert-thumb.svg"
+                  width="160"
+                  height="96"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <p class="cert-card__get">
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20%D1%84%D0%BE%D1%82%D0%BE%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%3A%20%D0%9A%D0%BE%D0%BB%D0%BE%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B8%20%D1%84%D1%80%D0%B5%D0%BD%D1%87%2C%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0%20Luxe%20Nails%202024"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Фото</a
+                  >
+                  <span class="cert-card__get-sep" aria-hidden="true">·</span>
+                  <a
+                    class="cert-card__get-link"
+                    href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%BF%D1%80%D0%BE%D1%88%D1%83%20PDF%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%B0%3A%20%D0%9A%D0%BE%D0%BB%D0%BE%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B8%20%D1%84%D1%80%D0%B5%D0%BD%D1%87"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >PDF</a
+                  >
+                </p>
+              </div>
+              <p class="cert-card__title">Колористика, френч и сложные покрытия</p>
+              <p class="cert-card__meta">Команда Luxe Nails · повышение квалификации · 2024</p>
+            </li>
+          </ul>
+          <p class="cert-footnote">
+            Нужны все сканы разом?
+            <a href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%B7%D0%B0%D0%BF%D1%80%D0%B0%D1%88%D0%B8%D0%B2%D0%B0%D1%8E%20%D0%BA%D0%BE%D0%BF%D0%B8%D0%B8%20%D1%81%D0%B5%D1%80%D1%82%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D0%B2" target="_blank" rel="noopener noreferrer">Напишите в WhatsApp</a>
+            — пришлём фото и PDF без лишней воды.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="visit-flow" data-reveal="from-right">
+        <div class="section__inner section__inner--narrow">
+          <p class="section__eyebrow">По шагам</p>
+          <h2 class="section__title">Как проходит визит</h2>
+          <p class="section__subtitle">Пять простых шагов — без сюрпризов и спешки.</p>
+          <ol class="visit-steps">
+            <li class="visit-steps__item" data-step-item>
+              <span class="visit-steps__num" aria-hidden="true">1</span>
+              <div>
+                <h3 class="visit-steps__title">Запись и напоминание</h3>
+                <p class="visit-steps__text">Вы выбираете услугу и время онлайн или в мессенджере. За день пришлём напоминание и короткую памятку «что взять с собой».</p>
+              </div>
+            </li>
+            <li class="visit-steps__item" data-step-item>
+              <span class="visit-steps__num" aria-hidden="true">2</span>
+              <div>
+                <h3 class="visit-steps__title">Встреча и консультация</h3>
+                <p class="visit-steps__text">Администратор проводит к мастеру, обсуждаем форму, длину, оттенок и любые ограничения по ногтевой пластине.</p>
+              </div>
+            </li>
+            <li class="visit-steps__item" data-step-item>
+              <span class="visit-steps__num" aria-hidden="true">3</span>
+              <div>
+                <h3 class="visit-steps__title">Подготовка и протокол</h3>
+                <p class="visit-steps__text">Санитарная обработка, одноразовые расходники при необходимости, аккуратная обработка кутикулы и базовая подготовка под покрытие.</p>
+              </div>
+            </li>
+            <li class="visit-steps__item" data-step-item>
+              <span class="visit-steps__num" aria-hidden="true">4</span>
+              <div>
+                <h3 class="visit-steps__title">Покрытие или дизайн</h3>
+                <p class="visit-steps__text">Нанесение базы, цвета, топа или наращивание по согласованному эскизу. В процессе можно скорректировать насыщенность оттенка.</p>
+              </div>
+            </li>
+            <li class="visit-steps__item" data-step-item>
+              <span class="visit-steps__num" aria-hidden="true">5</span>
+              <div>
+                <h3 class="visit-steps__title">Финиш и рекомендации</h3>
+                <p class="visit-steps__text">Фиксация топом, сушка, лёгкое масло для кутикулы. Мастер расскажет, как продлить стойкость и когда лучше записаться на коррекцию.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--dim" id="quick-book" data-reveal="from-left">
+        <div class="section__inner section__inner--narrow">
+          <p class="section__eyebrow">Связь</p>
+          <h2 class="section__title">Каналы записи</h2>
+          <p class="section__subtitle">
+            Основная форма — вверху страницы. Здесь быстрые ссылки и место под виджет YClients, DIKIDI или ваш сервис.
+          </p>
+          <div class="quick-book-compact glass-panel">
+            <div class="quick-book-compact__actions">
+              <a
+                class="btn btn--primary"
+                href="https://wa.me/79001234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Luxe%20Nails"
+                target="_blank"
+                rel="noopener noreferrer"
+                >WhatsApp</a
+              >
+              <a class="btn btn--ghost" href="https://t.me/luxe_nails_salon" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+            <div class="quick-book-compact__widget">
+              <p class="quick-book-compact__widget-label">Виджет онлайн-записи</p>
+              <div class="quick-book-widget-placeholder quick-book-widget-placeholder--compact" aria-hidden="true">
+                <span>Вставьте iframe вместо заглушки</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="route" data-reveal="from-right">
+        <div class="section__inner">
+          <p class="section__eyebrow">Локация</p>
+          <h2 class="section__title">Как добраться</h2>
+          <p class="section__subtitle">
+            Район «Патриаршие пруды» (условный пример): 7 минут от метро, удобный заезд на парковку ТЦ. Замените текст и координаты на реальные.
+          </p>
+          <div class="route-grid">
+            <div class="route-info">
+              <h3 class="route-info__title">Адрес</h3>
+              <p class="route-info__text" id="salon-address-text">г. Москва, ул. Примерная, 10, 2 этаж, офис 7</p>
+              <div class="route-actions">
+                <button type="button" class="btn btn--ghost route-actions__btn" data-copy-address data-address="г. Москва, ул. Примерная, 10, 2 этаж, офис 7">
+                  Скопировать адрес
+                </button>
+              </div>
+              <h3 class="route-info__title">Метро и пешком</h3>
+              <p class="route-info__text">
+                <strong>Тверская</strong> — выход к Никитскому бульвару, 6–7 минут пешком мимо кафе «Пример». <strong>Пушкинская</strong> — через подземный переход к Тверской, далее как к Тверской.
+              </p>
+              <h3 class="route-info__title">Парковка</h3>
+              <p class="route-info__text">Платная у ТЦ в 3 минутах пешком либо бесплатные места во второй половине дня — подскажем в сообщении.</p>
+              <h3 class="route-info__title">Домофон / ориентир</h3>
+              <p class="route-info__text">Вывеска Luxe Nails на двери кабинета; звонок на табличке у входа в бизнес-центр. Вход со двора — серые ворота с номером «10Б».</p>
+              <div class="route-links">
+                <a class="btn btn--ghost route-info__link" href="https://yandex.ru/maps/?text=%D1%83%D0%BB.%20%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%2C%2010" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a>
+                <a class="btn btn--ghost route-info__link" href="https://2gis.ru/moscow/search/%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%2010" target="_blank" rel="noopener noreferrer">2ГИС</a>
+              </div>
+            </div>
+            <div class="map-wrap">
+              <iframe
+                class="map-frame"
+                title="Карта: Luxe Nails"
+                loading="lazy"
+                src="https://yandex.ru/map-widget/v1/?ll=37.617699%2C55.755863&amp;z=16&amp;pt=37.617699%2C55.755863%2Cpm2rdm"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" data-reveal="from-right">
+        <div class="section__inner section__inner--split">
+          <div>
+            <p class="section__eyebrow">О нас</p>
+            <h2 class="section__title">О студии</h2>
+            <h3 class="about__subhead" id="events">События в студии</h3>
+            <p class="section__text">
+              Дни открытых дверей, мини-мастер-классы и презентации коллекций анонсируем в соцсетях
+              и по рассылке — подпишитесь, чтобы не пропустить.
+            </p>
+            <p class="section__text">
+              Luxe Nails — это небольшая команда сертифицированных мастеров и
+              уютное пространство в центре города. Мы не гонимся за потоком:
+              выделяем время на консультацию, подбор оттенка и аккуратную
+              работу без спешки.
+            </p>
+          </div>
+          <div class="hours" id="salon-hours">
+            <h3 class="hours__title">Часы работы</h3>
+            <p>Пн–Вс: 10:00 — 21:00</p>
+            <p class="hours__addr">ул. Примерная, 10 · 2 этаж</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dim" id="privacy" data-reveal="from-left">
+        <div class="section__inner section__inner--narrow">
+          <p class="section__eyebrow">Юридически</p>
+          <h2 class="section__title">Персональные данные</h2>
+          <p class="section__subtitle">
+            Кратко — как обрабатываем имя и телефон из заявок на сайте. Полный документ замените на текст юриста при запуске рекламы и CRM.
+          </p>
+          <div class="privacy-box">
+            <p class="privacy-box__p">
+              Отправляя форму или оставляя контакт в мессенджере, вы даёте согласие ИП/ООО «Luxe Nails» (условное наименование) на обработку
+              указанных данных: имя, телефон, предпочтения по записи — для обратной связи, подтверждения визита и информирования об акциях, если вы этого не отказались.
+            </p>
+            <p class="privacy-box__p">
+              Данные не передаём третьим лицам, кроме случаев, предусмотренных законом. Храним не дольше, чем нужно для целей записи и сервиса. Вы можете отозвать согласие,
+              написав на контактный телефон или в мессенджер студии — тогда заявка будет удалена из активной обработки.
+            </p>
+            <p class="privacy-box__p privacy-box__muted">
+              Это упрощённый шаблон для лендинга. Уточните у юриста формулировки под вашу организацию, способ хранения заявок и регион.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" data-lightbox aria-hidden="true">
+      <button type="button" class="lightbox__backdrop" data-lightbox-close aria-label="Закрыть просмотр"></button>
+      <figure class="lightbox__figure" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+        <button type="button" class="lightbox__close" data-lightbox-close aria-label="Закрыть">×</button>
+        <div class="lightbox__img" data-lightbox-image></div>
+        <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+      </figure>
+    </div>
+
+    <div class="promo-modal" data-promo-modal aria-hidden="true">
+      <div class="promo-modal__backdrop" data-promo-close></div>
+      <section class="promo-modal__card" role="dialog" aria-modal="true" aria-labelledby="promo-modal-title">
+        <button type="button" class="promo-modal__close" data-promo-close aria-label="Закрыть окно">×</button>
+        <p class="promo-modal__eyebrow">Спец-предложение</p>
+        <h2 class="promo-modal__title" id="promo-modal-title">-10% на первое посещение</h2>
+        <p class="promo-modal__text">
+          Для новых гостей закрепим скидку при записи через сайт. Выберите удобный слот в форме и укажите промокод
+          <strong>FIRST10</strong>.
+        </p>
+        <a class="btn btn--primary promo-modal__cta" href="#booking" data-promo-close>Записаться со скидкой</a>
+      </section>
+    </div>
+
+    <div class="reviews-tab" id="reviews-tab" aria-label="Отзывы гостей">
+      <button type="button" class="reviews-tab__toggle" data-reviews-toggle aria-expanded="false">
+        Отзывы
+      </button>
+      <section class="reviews-tab__panel" data-reviews-panel aria-hidden="true">
+        <div class="reviews-tab__head">
+          <div class="reviews-tab__head-text">
+            <p class="section__eyebrow">Соцдоказательство</p>
+            <h2 class="section__title">Отзывы гостей</h2>
+          </div>
+          <button type="button" class="reviews-tab__close" data-reviews-close aria-label="Закрыть отзывы">
+            ×
+          </button>
+        </div>
+        <p class="section__subtitle">
+          Средняя оценка по записям и обратной связи в соцсетях — <strong>4,9</strong> из 5.
+        </p>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★★</p>
+            <p class="review-card__text">
+              «Записали на удобное окно в тот же день. Покрытие ровное, без наплывов, прошло уже 16 дней — всё на месте.»
+            </p>
+            <p class="review-card__meta">Екатерина · гель-лак + минималистичный дизайн · январь 2026</p>
+          </article>
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★★</p>
+            <p class="review-card__text">
+              «Первый раз делала наращивание — мастер объяснила каждый шаг, подобрала форму под кисть. Выглядит очень естественно.»
+            </p>
+            <p class="review-card__meta">Алина · наращивание, форма миндаль · февраль 2026</p>
+          </article>
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★★</p>
+            <p class="review-card__text">
+              «Очень чисто и спокойно. Инструменты вскрывают при клиенте, расходники одноразовые — для меня это решающий фактор.»
+            </p>
+            <p class="review-card__meta">Наталья · комбинированный маникюр · март 2026</p>
+          </article>
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★★</p>
+            <p class="review-card__text">
+              «Френч сделали идеально: тонкая аккуратная линия, кутикула чистая. Получила комплименты уже в первый день.»
+            </p>
+            <p class="review-card__meta">Ольга · френч + укрепление · март 2026</p>
+          </article>
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★★</p>
+            <p class="review-card__text">
+              «Удобно, что можно сразу написать в WhatsApp и согласовать мастера. Ответили быстро, напомнили за день до визита.»
+            </p>
+            <p class="review-card__meta">Марина · маникюр + гель-лак</p>
+          </article>
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★★</p>
+            <p class="review-card__text">
+              «После снятия в других местах ногти были тонкие, здесь сделали восстановление и щадящий протокол. Через месяц вид совсем другой.»
+            </p>
+            <p class="review-card__meta">Вероника · восстановление ногтей</p>
+          </article>
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★★</p>
+            <p class="review-card__text">
+              «Делала подарочный сертификат маме — красиво оформили, всё прошло без задержек. Сервис очень деликатный.»
+            </p>
+            <p class="review-card__meta">Ирина · подарочный визит</p>
+          </article>
+          <article class="review-card">
+            <p class="review-card__stars" aria-hidden="true">★★★★☆</p>
+            <p class="review-card__text">
+              «Немного подождала начало, но качество полностью перекрыло ожидание. Мастер помогла подобрать спокойный оттенок под офис.»
+            </p>
+            <p class="review-card__meta">Софья · однотонное покрытие</p>
+          </article>
+        </div>
+        <p class="reviews-cta">
+          Уже были у нас?
+          <a
+            href="https://yandex.ru/maps/?text=Luxe%20Nails%20%D1%81%D1%82%D1%83%D0%B4%D0%B8%D1%8F%20%D0%BC%D0%B0%D0%BD%D0%B8%D0%BA%D1%8E%D1%80%D0%B0%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Найти организацию и оставить отзыв в Яндексе</a
+          >
+        </p>
+      </section>
+    </div>
+
+    <footer class="footer" id="contact">
+      <div class="footer__inner">
+        <p class="footer__copy">© Luxe Nails, 2026. Все права защищены.</p>
+        <p class="footer__links">
+          <a href="tel:+79001234567">+7 (900) 123-45-67</a>
+          ·
+          <a href="#booking">Запись</a>
+          ·
+          <a href="#first-visit-gift">Подарок</a>
+          ·
+          <a href="#gift-cards">Подарочный</a>
+          ·
+          <a href="#prices">Цены</a>
+          ·
+          <a href="#studio-video">Видео</a>
+          ·
+          <a href="faq.html">FAQ</a>
+          ·
+          <a href="#visit-flow">Визит</a>
+          ·
+          <a href="cancellation.html">Отмена</a>
+          ·
+          <a href="#master-certs">Дипломы</a>
+          ·
+          <a href="#privacy">ПДн</a>
+        </p>
+      </div>
+    </footer>
+
+    <button type="button" class="back-top" data-back-top aria-label="Наверх">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M18 15l-6-6-6 6"/>
+      </svg>
+    </button>
+
+    <div class="mobile-cta" aria-label="Быстрая запись">
+      <a class="mobile-cta__btn mobile-cta__btn--call" href="tel:+79001234567">Позвонить</a>
+      <a class="mobile-cta__btn mobile-cta__btn--book" href="#booking">Записаться</a>
+    </div>
+
+    <a class="floating-cta" href="#booking" data-floating-cta aria-label="Быстрая запись в форму">
+      <span class="floating-cta__dot" aria-hidden="true"></span>
+      <span>Записаться</span>
+    </a>
+
+    <!-- Яндекс.Метрика: замените 00000000 на номер счётчика и раскомментируйте блок. -->
+    <!--
+    <script type="text/javascript" defer>
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+      (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+      ym(00000000, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/00000000" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    -->
+
+    <script src="site-brain.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
