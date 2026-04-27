@@ -10,6 +10,8 @@
     />
     <title>Хиты сезона — Luxe Nails</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -177,24 +179,87 @@
     </header>
 
     <main>
-      <section class="section section--dim" id="hits-season" data-reveal="from-right">
-        <div class="section__inner section__inner--narrow">
+      <section class="section section--dim luxe-landing luxe-landing--hits" id="hits-season" data-reveal="from-right">
+        <div class="section__inner luxe-landing__inner">
           <p class="page-sub__back">
             <a href="index.html#top">← На главную</a>
           </p>
-          <p class="section__eyebrow">Тренды</p>
-          <h2 class="section__title">Хиты сезона</h2>
-          <p class="section__subtitle">Подборка того, что чаще всего выбирают гости этой весны — можно сразу назвать мастеру при записи.</p>
-          <div class="policy-box">
-            <ul class="policy-box__list">
-              <li><strong>Молочный френч и «лучи»</strong> — мягкая линия улыбки, пастель или контрастный белый, тонкие акценты без перегруза.</li>
-              <li><strong>Вельвет и мягкий хром</strong> — сатиновый блик без зеркала «как ложка»: смотрится дорого в офисе и на вечер.</li>
-              <li><strong>Микромилл и тонкий лайн-арт</strong> — графика и контуры в один штрих, часто в связке с нюдовой базой.</li>
-              <li><strong>Глазурованный однотон</strong> — плотный нюд или «вишня» с каплей топа без дизайна: быстро, стойко, универсально.</li>
-            </ul>
-            <p class="policy-box__note">Точные оттенки и референсы лучше согласовать в директ или при записи — подберём под тон кожи и форму.</p>
+
+          <header class="luxe-landing__intro">
+            <p class="section__eyebrow luxe-landing__pulse-label">Тренды</p>
+            <h2 class="section__title luxe-landing__title">Хиты сезона</h2>
+            <p class="section__subtitle luxe-landing__lead">
+              Подборка того, что чаще всего выбирают гости этой весны — назовите пункт мастеру при записи или покажите референс из
+              <a href="index.html#work-gallery">галереи</a>.
+            </p>
+          </header>
+
+          <div class="luxe-landing__mosaic" aria-hidden="true">
+            <div class="luxe-landing__mosaic-glow"></div>
+            <div class="luxe-landing__mosaic-primary luxe-landing__mosaic-img luxe-landing__mosaic-img--a"></div>
+            <div class="luxe-landing__mosaic-stack">
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--b"></div>
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--c"></div>
+            </div>
           </div>
-          <p class="section__text" style="margin-top:1.25rem"><a class="btn btn--primary" href="index.html#booking">Записаться на хит сезона</a></p>
+          <p class="luxe-landing__mosaic-caption">
+            Снимки с палитры и рабочих мест студии — ориентир для вашей записи.
+          </p>
+
+          <ul class="luxe-landing__grid" role="list">
+            <li class="luxe-landing__card" style="--land-i: 0">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--1" role="img" aria-label="Пример: молочный френч"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">01</span>
+                <h3 class="luxe-landing__card-title">Молочный френч и «лучи»</h3>
+                <p class="luxe-landing__card-text">
+                  Мягкая линия улыбки, пастель или контрастный белый, тонкие акценты без перегруза.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 1">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--2" role="img" aria-label="Пример: вельвет и хром"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">02</span>
+                <h3 class="luxe-landing__card-title">Вельвет и мягкий хром</h3>
+                <p class="luxe-landing__card-text">
+                  Сатиновый блик без зеркала «как ложка» — дорого в офисе и на вечер.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 2">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--3" role="img" aria-label="Пример: микро-арт"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">03</span>
+                <h3 class="luxe-landing__card-title">Микромилл и лайн-арт</h3>
+                <p class="luxe-landing__card-text">
+                  Графика в один штрих — часто в связке с нюдовой базой.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 3">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--4" role="img" aria-label="Пример: глазурованный однотон"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">04</span>
+                <h3 class="luxe-landing__card-title">Глазурованный однотон</h3>
+                <p class="luxe-landing__card-text">
+                  Плотный нюд или «вишня» с топом без дизайна: быстро, стойко, универсально.
+                </p>
+              </div>
+            </li>
+          </ul>
+
+          <p class="policy-box__note luxe-landing__footnote">
+            Точные оттенки и референсы лучше согласовать в директ или при записи — подберём под тон кожи и форму.
+          </p>
+          <div class="luxe-landing__cta">
+            <a class="btn btn--primary" href="index.html#booking">Записаться на хит сезона</a>
+            <a class="btn btn--ghost" href="index.html#work-gallery">Смотреть работы</a>
+          </div>
         </div>
       </section>
     </main>

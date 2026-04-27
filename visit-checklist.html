@@ -10,6 +10,8 @@
     />
     <title>Перед визитом — Luxe Nails</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -177,23 +179,80 @@
     </header>
 
     <main>
-      <section class="section" id="visit-checklist" data-reveal="from-left">
-        <div class="section__inner section__inner--narrow">
+      <section class="section section--dim luxe-landing luxe-landing--checklist" id="visit-checklist" data-reveal="from-left">
+        <div class="section__inner luxe-landing__inner">
           <p class="page-sub__back">
             <a href="index.html#top">← На главную</a>
           </p>
-          <p class="section__eyebrow">Чек-лист</p>
-          <h2 class="section__title">Перед визитом</h2>
-          <p class="section__subtitle">Небольшая памятка, чтобы визит прошёл спокойно и вовремя.</p>
-          <div class="policy-box">
-            <ul class="policy-box__list">
-              <li><strong>За 24 часа</strong> — не стоит агрессивно срезать кутикулу дома и ковырять покрытие: так проще сохранить пластину под работу мастера.</li>
-              <li><strong>В день визита</strong> — лучше не наносить тяжёлое масло прямо перед процедурой; если используете — сообщите, нужно ли обезжирить.</li>
-              <li><strong>Перенос</strong> — напишите заранее, см. также <a href="cancellation.html">правила отмены</a>.</li>
-              <li><strong>С собой</strong> — при желании принесите референс фото; для длинных ногтей — любимый цвет из своей коллекции лаков для сверки.</li>
-            </ul>
+          <header class="luxe-landing__intro">
+            <p class="section__eyebrow luxe-landing__pulse-label">Чек-лист</p>
+            <h2 class="section__title luxe-landing__title">Перед визитом</h2>
+            <p class="section__subtitle luxe-landing__lead">
+              Памятка, чтобы визит прошёл спокойно. Правила переноса — на странице
+              <a href="cancellation.html">отмены визита</a>.
+            </p>
+          </header>
+          <div class="luxe-landing__mosaic" aria-hidden="true">
+            <div class="luxe-landing__mosaic-glow"></div>
+            <div class="luxe-landing__mosaic-primary luxe-landing__mosaic-img luxe-landing__mosaic-img--a"></div>
+            <div class="luxe-landing__mosaic-stack">
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--b"></div>
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--c"></div>
+            </div>
           </div>
-          <p class="section__text" style="margin-top:1.25rem"><a class="btn btn--primary" href="index.html#booking">На форму записи</a></p>
+          <p class="luxe-landing__mosaic-caption">
+            Пара строк — чтобы визит прошёл без спешки и сюрпризов.
+          </p>
+          <ul class="luxe-landing__grid" role="list">
+            <li class="luxe-landing__card" style="--land-i: 0">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--1" role="img" aria-label="За сутки до визита"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">01</span>
+                <h3 class="luxe-landing__card-title">За 24 часа</h3>
+                <p class="luxe-landing__card-text">
+                  Не срезайте кутикулу агрессивно и не ковыряйте покрытие — так проще сохранить пластину под работу мастера.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 1">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--2" role="img" aria-label="В день визита"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">02</span>
+                <h3 class="luxe-landing__card-title">В день визита</h3>
+                <p class="luxe-landing__card-text">
+                  Тяжёлое масло лучше не наносить прямо перед процедурой; если нанесли — скажите, нужно ли обезжирить.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 2">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--3" role="img" aria-label="Перенос записи"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">03</span>
+                <h3 class="luxe-landing__card-title">Перенос</h3>
+                <p class="luxe-landing__card-text">
+                  Напишите заранее — условия переноса и отмены см. в отдельном разделе.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 3">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--4" role="img" aria-label="Что взять с собой"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">04</span>
+                <h3 class="luxe-landing__card-title">С собой</h3>
+                <p class="luxe-landing__card-text">
+                  Референс фото по желанию; для длинных ногтей — любимый лак для сверки оттенка.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <div class="luxe-landing__cta">
+            <a class="btn btn--primary" href="index.html#booking">На форму записи</a>
+            <a class="btn btn--ghost" href="cancellation.html">Правила отмены</a>
+          </div>
         </div>
       </section>
     </main>

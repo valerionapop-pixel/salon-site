@@ -10,6 +10,8 @@
     />
     <title>Акции и пакеты — Luxe Nails</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -177,23 +179,72 @@
     </header>
 
     <main>
-      <section class="section section--dim" id="offers" data-reveal="from-left">
-        <div class="section__inner section__inner--narrow">
+      <section class="section section--dim luxe-landing luxe-landing--offers" id="offers" data-reveal="from-left">
+        <div class="section__inner luxe-landing__inner">
           <p class="page-sub__back">
             <a href="index.html#top">← На главную</a>
           </p>
-          <p class="section__eyebrow">Акции</p>
-          <h2 class="section__title">Успей записаться</h2>
-          <p class="section__subtitle">Актуальные пакеты недели и идеи для совместного визита — условия уточняйте при бронировании.</p>
-          <div class="policy-box">
-            <ul class="policy-box__list">
-              <li><strong>Пн–чт до 14:00</strong> — скидка 10% на комплекс «маникюр + гель-лак» при записи через форму на сайте.</li>
-              <li><strong>Парный визит</strong> — два полноценных слота подряд: −15% на второй визит в паре (по согласованию с администратором).</li>
-              <li><strong>Длинные процедуры</strong> — на наращивание или сложный дизайн фиксируем прайс и время заранее, без сюрпризов в день визита.</li>
-            </ul>
-            <p class="policy-box__note">Акции не суммируются с другими промокодами. Актуальный список дат может меняться — напишите нам перед записью.</p>
+          <header class="luxe-landing__intro">
+            <p class="section__eyebrow luxe-landing__pulse-label">Акции</p>
+            <h2 class="section__title luxe-landing__title">Успей записаться</h2>
+            <p class="section__subtitle luxe-landing__lead">
+              Актуальные пакеты недели и идеи для совместного визита — условия уточняйте при бронировании. Цены в
+              <a href="index.html#prices">прайсе</a>.
+            </p>
+          </header>
+          <div class="luxe-landing__mosaic" aria-hidden="true">
+            <div class="luxe-landing__mosaic-glow"></div>
+            <div class="luxe-landing__mosaic-primary luxe-landing__mosaic-img luxe-landing__mosaic-img--a"></div>
+            <div class="luxe-landing__mosaic-stack">
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--b"></div>
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--c"></div>
+            </div>
           </div>
-          <p class="section__text" style="margin-top:1.25rem"><a class="btn btn--primary" href="index.html#booking">Выбрать слот</a> · <a href="index.html#prices">Прайс</a></p>
+          <p class="luxe-landing__mosaic-caption">
+            Акции действуют при подтверждённой записи — уточняйте даты у администратора.
+          </p>
+          <ul class="luxe-landing__grid" role="list">
+            <li class="luxe-landing__card" style="--land-i: 0">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--1" role="img" aria-label="Акция утром"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">01</span>
+                <h3 class="luxe-landing__card-title">Пн–чт до 14:00</h3>
+                <p class="luxe-landing__card-text">
+                  Скидка 10% на комплекс «маникюр + гель-лак» при записи через форму на сайте.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 1">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--2" role="img" aria-label="Парный визит"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">02</span>
+                <h3 class="luxe-landing__card-title">Парный визит</h3>
+                <p class="luxe-landing__card-text">
+                  Два полноценных слота подряд: −15% на второй визит в паре — по согласованию с администратором.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 2">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--3" role="img" aria-label="Длинные процедуры"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">03</span>
+                <h3 class="luxe-landing__card-title">Длинные процедуры</h3>
+                <p class="luxe-landing__card-text">
+                  Наращивание или сложный дизайн — фиксируем прайс и время заранее, без сюрпризов в день визита.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <p class="policy-box__note luxe-landing__footnote">
+            Акции не суммируются с другими промокодами. Актуальный список дат может меняться — напишите нам перед записью.
+          </p>
+          <div class="luxe-landing__cta">
+            <a class="btn btn--primary" href="index.html#booking">Выбрать слот</a>
+            <a class="btn btn--ghost" href="index.html#prices">Прайс</a>
+          </div>
         </div>
       </section>
     </main>

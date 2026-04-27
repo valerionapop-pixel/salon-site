@@ -10,6 +10,8 @@
     />
     <title>О студии — Luxe Nails</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -177,17 +179,70 @@
     </header>
 
     <main>
-      <section class="section section--dim" id="about-studio" data-reveal="from-left">
-        <div class="section__inner section__inner--narrow">
+      <section class="section section--dim luxe-landing luxe-landing--about" id="about-studio" data-reveal="from-left">
+        <div class="section__inner luxe-landing__inner">
           <p class="page-sub__back">
             <a href="index.html#top">← На главную</a>
           </p>
-          <p class="section__eyebrow">О нас</p>
-          <h2 class="section__title">О студии</h2>
-          <p class="section__subtitle">Небольшая команда, фокус на качестве и предсказуемом результате.</p>
-          <p class="section__text">Мы держим небольшой штат сертифицированных мастеров и не гонимся за конвейером: на каждого гостя есть время на консультацию, подбор оттенка и аккуратную работу без спешки.</p>
-          <p class="section__text">Студия в спокойной цветовой гамме, отдельные кресла и приватность — можно работать с ноутбуком или просто выдохнуть.</p>
-          <p class="section__text">Адрес и часы — на <a href="index.html#route">странице контактов</a> главного сайта; за подарочным сертификатом и акциями — в блок <a href="index.html#gift-cards">подарки</a>.</p>
+          <header class="luxe-landing__intro">
+            <p class="section__eyebrow luxe-landing__pulse-label">О нас</p>
+            <h2 class="section__title luxe-landing__title">О студии</h2>
+            <p class="section__subtitle luxe-landing__lead">
+              Небольшая команда и предсказуемый результат — без конвейера. Адрес и часы на
+              <a href="index.html#route">главной</a>, подарки — в блоке
+              <a href="index.html#gift-cards">сертификатов</a>.
+            </p>
+          </header>
+          <div class="luxe-landing__mosaic" aria-hidden="true">
+            <div class="luxe-landing__mosaic-glow"></div>
+            <div class="luxe-landing__mosaic-primary luxe-landing__mosaic-img luxe-landing__mosaic-img--a"></div>
+            <div class="luxe-landing__mosaic-stack">
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--b"></div>
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--c"></div>
+            </div>
+          </div>
+          <p class="luxe-landing__mosaic-caption">
+            Небольшое пространство без конвейера — время на результат, а не на поток.
+          </p>
+          <ul class="luxe-landing__grid" role="list">
+            <li class="luxe-landing__card" style="--land-i: 0">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--1" role="img" aria-label="Команда и темп"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">01</span>
+                <h3 class="luxe-landing__card-title">Команда и темп</h3>
+                <p class="luxe-landing__card-text">
+                  Сертифицированные мастера, время на консультацию, подбор оттенка и работу без спешки.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 1">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--2" role="img" aria-label="Атмосфера"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">02</span>
+                <h3 class="luxe-landing__card-title">Атмосфера</h3>
+                <p class="luxe-landing__card-text">
+                  Спокойная палитра интерьера, отдельные кресла и приватность — можно с ноутбуком или просто отдохнуть.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 2">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--3" role="img" aria-label="Как с нами связаться"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">03</span>
+                <h3 class="luxe-landing__card-title">Дальше</h3>
+                <p class="luxe-landing__card-text">
+                  Запись и маршрут — на главной странице; вопросы — через форму или мессенджеры.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <div class="luxe-landing__cta">
+            <a class="btn btn--primary" href="index.html#booking">Записаться</a>
+            <a class="btn btn--ghost" href="index.html#studio-tour">Тур по студии</a>
+          </div>
         </div>
       </section>
     </main>

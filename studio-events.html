@@ -10,6 +10,8 @@
     />
     <title>События в студии — Luxe Nails</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -177,29 +179,74 @@
     </header>
 
     <main>
-      <section class="section" id="studio-events" data-reveal="from-right">
-        <div class="section__inner section__inner--narrow">
+      <section class="section section--dim luxe-landing luxe-landing--events" id="studio-events" data-reveal="from-right">
+        <div class="section__inner luxe-landing__inner">
           <p class="page-sub__back">
             <a href="index.html#top">← На главную</a>
           </p>
-          <p class="section__eyebrow">Афиша</p>
-          <h2 class="section__title">События в студии</h2>
-          <p class="section__subtitle">Собираем гостей не только на процедуры: короткие встречи с демо и разбором трендов.</p>
-          <div class="care-grid">
-            <article class="care-card">
-              <h3 class="care-card__title">Мини-мастер-классы</h3>
-              <p class="care-card__text">Раз в месяц — часовая встреча: показываем технику стемпинга или работу с фольгой, можно задать вопросы без записи на полноценный визит.</p>
-            </article>
-            <article class="care-card">
-              <h3 class="care-card__title">День открытых дверей</h3>
-              <p class="care-card__text">Квартальный формат: экскурсия по зонам стерильности, дегустация топов и мини-консультации по уходу.</p>
-            </article>
-            <article class="care-card">
-              <h3 class="care-card__title">Презентации коллекций</h3>
-              <p class="care-card__text">Когда привозим новую палитру или коллаборацию с брендом — анонсируем дату в Telegram и Instagram, места ограничены.</p>
-            </article>
+          <header class="luxe-landing__intro">
+            <p class="section__eyebrow luxe-landing__pulse-label">Афиша</p>
+            <h2 class="section__title luxe-landing__title">События в студии</h2>
+            <p class="section__subtitle luxe-landing__lead">
+              Собираем гостей не только на процедуры: короткие встречи с демо и разбором трендов.
+            </p>
+          </header>
+          <div class="luxe-landing__mosaic" aria-hidden="true">
+            <div class="luxe-landing__mosaic-glow"></div>
+            <div class="luxe-landing__mosaic-primary luxe-landing__mosaic-img luxe-landing__mosaic-img--a"></div>
+            <div class="luxe-landing__mosaic-stack">
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--b"></div>
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--c"></div>
+            </div>
           </div>
-          <p class="section__text" style="margin-top:1.5rem">Следить за датами: <a href="https://t.me/luxe_nails_salon" target="_blank" rel="noopener noreferrer">Telegram</a> и <a href="https://www.instagram.com/luxenails_salon/" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
+          <p class="luxe-landing__mosaic-caption">
+            Даты и лимит мест — в мессенджерах студии, анонс заранее.
+          </p>
+          <ul class="luxe-landing__grid" role="list">
+            <li class="luxe-landing__card" style="--land-i: 0">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--1" role="img" aria-label="Мастер-класс"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">01</span>
+                <h3 class="luxe-landing__card-title">Мини-мастер-классы</h3>
+                <p class="luxe-landing__card-text">
+                  Раз в месяц — час с демо стемпинга или фольги; вопросы без обязательной записи на полный визит.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 1">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--2" role="img" aria-label="Открытые двери"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">02</span>
+                <h3 class="luxe-landing__card-title">День открытых дверей</h3>
+                <p class="luxe-landing__card-text">
+                  Экскурсия по зонам стерильности, дегустация топов и мини-консультации по уходу.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 2">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--3" role="img" aria-label="Презентация коллекции"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">03</span>
+                <h3 class="luxe-landing__card-title">Презентации коллекций</h3>
+                <p class="luxe-landing__card-text">
+                  Новая палитра или коллаборация — дата в Telegram и Instagram; места ограничены.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <p class="policy-box__note luxe-landing__footnote">
+            Следить за датами:
+            <a href="https://t.me/luxe_nails_salon" target="_blank" rel="noopener noreferrer">Telegram</a>
+            и
+            <a href="https://www.instagram.com/luxenails_salon/" target="_blank" rel="noopener noreferrer">Instagram</a>.
+          </p>
+          <div class="luxe-landing__cta">
+            <a class="btn btn--primary" href="index.html#booking">Записаться на визит</a>
+            <a class="btn btn--ghost" href="index.html#quick-book">Каналы связи</a>
+          </div>
         </div>
       </section>
     </main>

@@ -10,6 +10,8 @@
     />
     <title>Новинки в студии — Luxe Nails</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -177,23 +179,80 @@
     </header>
 
     <main>
-      <section class="section" id="new-collections" data-reveal="from-right">
-        <div class="section__inner section__inner--narrow">
+      <section class="section section--dim luxe-landing luxe-landing--collections" id="new-collections" data-reveal="from-right">
+        <div class="section__inner luxe-landing__inner">
           <p class="page-sub__back">
             <a href="index.html#top">← На главную</a>
           </p>
-          <p class="section__eyebrow">Коллекции</p>
-          <h2 class="section__title">Новинки</h2>
-          <p class="section__subtitle">Что недавно появилось на столах мастеров — первыми тестируем сами, потом предлагаем вам.</p>
-          <div class="policy-box">
-            <ul class="policy-box__list">
-              <li><strong>Палитра весна–лето</strong> — расширение нюдов и «сочных» полупрозрачных оттенков, отдельная линейка для короткой длины.</li>
-              <li><strong>Топы без липкого слоя</strong> — быстрее финиш, меньше пыли; подходит под минималистичный дизайн.</li>
-              <li><strong>Трансферная фольга и плёнка</strong> — новые узоры под вельвет и под глянец; комбинируем с ручной росписью.</li>
-              <li><strong>Укрепляющие базы</strong> — мягкая гибкая и жёсткая линия под разный тип пластины — подберём на консультации.</li>
-            </ul>
+          <header class="luxe-landing__intro">
+            <p class="section__eyebrow luxe-landing__pulse-label">Коллекции</p>
+            <h2 class="section__title luxe-landing__title">Новинки</h2>
+            <p class="section__subtitle luxe-landing__lead">
+              Что недавно появилось на столах мастеров — первыми тестируем сами, потом предлагаем вам. Вдохновение — в
+              <a href="index.html#work-gallery">галерее</a>.
+            </p>
+          </header>
+          <div class="luxe-landing__mosaic" aria-hidden="true">
+            <div class="luxe-landing__mosaic-glow"></div>
+            <div class="luxe-landing__mosaic-primary luxe-landing__mosaic-img luxe-landing__mosaic-img--a"></div>
+            <div class="luxe-landing__mosaic-stack">
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--b"></div>
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--c"></div>
+            </div>
           </div>
-          <p class="section__text" style="margin-top:1.25rem;text-align:center"><a class="btn btn--ghost" href="index.html#portfolio">Смотреть портфолио</a></p>
+          <p class="luxe-landing__mosaic-caption">
+            Новинки тестируем на себе, прежде чем предложить вам.
+          </p>
+          <ul class="luxe-landing__grid" role="list">
+            <li class="luxe-landing__card" style="--land-i: 0">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--1" role="img" aria-label="Палитра весна-лето"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">01</span>
+                <h3 class="luxe-landing__card-title">Палитра весна–лето</h3>
+                <p class="luxe-landing__card-text">
+                  Нюды и «сочные» полупрозрачные оттенки, отдельная линейка для короткой длины.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 1">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--2" role="img" aria-label="Топы без липкого слоя"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">02</span>
+                <h3 class="luxe-landing__card-title">Топы без липкого слоя</h3>
+                <p class="luxe-landing__card-text">
+                  Быстрее финиш, меньше пыли — удобно под минималистичный дизайн.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 2">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--3" role="img" aria-label="Фольга и плёнка"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">03</span>
+                <h3 class="luxe-landing__card-title">Фольга и плёнка</h3>
+                <p class="luxe-landing__card-text">
+                  Новые узоры под вельвет и глянец; комбинируем с ручной росписью.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 3">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--4" role="img" aria-label="Укрепляющие базы"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">04</span>
+                <h3 class="luxe-landing__card-title">Укрепляющие базы</h3>
+                <p class="luxe-landing__card-text">
+                  Гибкая и жёсткая линия под разный тип пластины — подберём на консультации.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <div class="luxe-landing__cta">
+            <a class="btn btn--primary" href="index.html#booking">Записаться с новинкой</a>
+            <a class="btn btn--ghost" href="index.html#portfolio">Портфолио на главной</a>
+          </div>
         </div>
       </section>
     </main>

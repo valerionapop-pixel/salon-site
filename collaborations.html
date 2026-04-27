@@ -10,6 +10,8 @@
     />
     <title>Коллаборации — Luxe Nails</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -177,27 +179,68 @@
     </header>
 
     <main>
-      <section class="section section--dim" id="collaborations" data-reveal="from-left">
-        <div class="section__inner section__inner--narrow">
+      <section class="section section--dim luxe-landing luxe-landing--collab" id="collaborations" data-reveal="from-left">
+        <div class="section__inner luxe-landing__inner">
           <p class="page-sub__back">
             <a href="index.html#top">← На главную</a>
           </p>
-          <p class="section__eyebrow">Проекты</p>
-          <h2 class="section__title">Коллаборации</h2>
-          <p class="section__subtitle">Совместные проекты — повод попробовать то, чего нет в обычном прайсе.</p>
-          <div class="care-grid">
-            <article class="care-card">
-              <h3 class="care-card__title">Локальный jewelry-бренд</h3>
-              <p class="care-card__text">Микрокольца и цепочки под кутикулу в тон вашим украшениям — на время мероприятия или как акцент в дизайне.</p>
-            </article>
-            <article class="care-card">
-              <h3 class="care-card__title">Иллюстратор</h3>
-              <p class="care-card__text">Ограниченная серия принтов для слайдеров и тонкой росписи; часть мотивов доступна только в наших слотах два месяца.</p>
-            </article>
-            <article class="care-card">
-              <h3 class="care-card__title">Как попасть</h3>
-              <p class="care-card__text">Слоты на коллаборации открываем отдельной рассылкой; напишите «коллаб» администратору — пришлём условия и референсы.</p>
-            </article>
+          <header class="luxe-landing__intro">
+            <p class="section__eyebrow luxe-landing__pulse-label">Проекты</p>
+            <h2 class="section__title luxe-landing__title">Коллаборации</h2>
+            <p class="section__subtitle luxe-landing__lead">
+              Совместные проекты — повод попробовать то, чего нет в обычном прайсе. Примеры работ — в
+              <a href="index.html#work-gallery">галерее</a>.
+            </p>
+          </header>
+          <div class="luxe-landing__mosaic" aria-hidden="true">
+            <div class="luxe-landing__mosaic-glow"></div>
+            <div class="luxe-landing__mosaic-primary luxe-landing__mosaic-img luxe-landing__mosaic-img--a"></div>
+            <div class="luxe-landing__mosaic-stack">
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--b"></div>
+              <div class="luxe-landing__mosaic-img luxe-landing__mosaic-img--c"></div>
+            </div>
+          </div>
+          <p class="luxe-landing__mosaic-caption">
+            Коллаборации — ограниченные слоты и отдельные условия, уточняйте у администратора.
+          </p>
+          <ul class="luxe-landing__grid" role="list">
+            <li class="luxe-landing__card" style="--land-i: 0">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--1" role="img" aria-label="Jewelry-коллаб"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">01</span>
+                <h3 class="luxe-landing__card-title">Локальный jewelry-бренд</h3>
+                <p class="luxe-landing__card-text">
+                  Микрокольца и цепочки под кутикулу в тон украшениям — на событие или как акцент в дизайне.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 1">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--2" role="img" aria-label="Иллюстратор"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">02</span>
+                <h3 class="luxe-landing__card-title">Иллюстратор</h3>
+                <p class="luxe-landing__card-text">
+                  Лимитированные принты для слайдеров и росписи; часть мотивов — только у нас ограниченное время.
+                </p>
+              </div>
+            </li>
+            <li class="luxe-landing__card" style="--land-i: 2">
+              <div class="luxe-landing__card-shine" aria-hidden="true"></div>
+              <div class="luxe-landing__card-photo luxe-landing__card-photo--3" role="img" aria-label="Как участвовать"></div>
+              <div class="luxe-landing__card-body">
+                <span class="luxe-landing__card-num" aria-hidden="true">03</span>
+                <h3 class="luxe-landing__card-title">Как попасть</h3>
+                <p class="luxe-landing__card-text">
+                  Слоты открываем рассылкой; напишите «коллаб» администратору — пришлём условия и референсы.
+                </p>
+              </div>
+            </li>
+          </ul>
+          <div class="luxe-landing__cta">
+            <a class="btn btn--primary" href="index.html#booking">Записаться</a>
+            <a class="btn btn--ghost" href="https://wa.me/79001234567" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
           </div>
         </div>
       </section>

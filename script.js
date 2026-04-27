@@ -261,6 +261,19 @@
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => apply(btn.getAttribute("data-gallery-filter") || "all"));
   });
+
+  function resetGalleryVisibility() {
+    apply("all");
+    root.querySelectorAll("[data-gallery-item]").forEach((el) => {
+      el.removeAttribute("hidden");
+      el.hidden = false;
+    });
+  }
+
+  resetGalleryVisibility();
+  window.addEventListener("pageshow", (e) => {
+    if (e.persisted) resetGalleryVisibility();
+  });
 })();
 
 (function () {
@@ -639,23 +652,104 @@
     node.setAttribute("data-animate", "");
   });
 
+  const animated = document.querySelectorAll("[data-animate]");
+
+  function markVisible(el) {
+    el.classList.add("is-visible");
+  }
+
   if (!("IntersectionObserver" in window)) {
-    nodes.forEach((node) => node.classList.add("is-visible"));
+    animated.forEach((el) => markVisible(el));
     return;
   }
+
+  const narrow =
+    window.matchMedia && window.matchMedia("(max-width: 960px), (max-height: 520px)").matches;
+  const observerOpts = narrow
+    ? { threshold: 0, rootMargin: "0px 0px 12% 0px" }
+    : { threshold: 0.12, rootMargin: "0px 0px -5% 0px" };
 
   const io = new IntersectionObserver(
     (entries, observer) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-visible");
+        markVisible(entry.target);
         observer.unobserve(entry.target);
       });
     },
-    { threshold: 0.16, rootMargin: "0px 0px -8% 0px" }
+    observerOpts
   );
 
-  nodes.forEach((node) => io.observe(node));
+  function viewportHeight() {
+    const vv = window.visualViewport;
+    if (vv && typeof vv.height === "number" && vv.height > 0) {
+      return vv.height;
+    }
+    return window.innerHeight || document.documentElement.clientHeight || 0;
+  }
+
+  /** Страховка: IO/WebView не срабатывает; якорь #… скроллит после первого кадра. */
+  function flushVisibleInViewport() {
+    const vh = viewportHeight();
+    const slack = 120;
+    animated.forEach((el) => {
+      if (el.classList.contains("is-visible")) return;
+      const r = el.getBoundingClientRect();
+      if (r.bottom > -slack && r.top < vh + slack) {
+        markVisible(el);
+        io.unobserve(el);
+      }
+    });
+  }
+
+  let flushRaf = 0;
+  function scheduleFlush() {
+    if (flushRaf) return;
+    flushRaf = window.requestAnimationFrame(() => {
+      flushRaf = 0;
+      flushVisibleInViewport();
+    });
+  }
+
+  animated.forEach((node) => io.observe(node));
+
+  const workGallery = document.getElementById("work-gallery");
+  if (workGallery) {
+    markVisible(workGallery);
+    io.unobserve(workGallery);
+  }
+
+  requestAnimationFrame(() => {
+    requestAnimationFrame(flushVisibleInViewport);
+  });
+  window.addEventListener("load", scheduleFlush, { once: true });
+  window.addEventListener("scroll", scheduleFlush, { passive: true });
+  window.addEventListener("resize", scheduleFlush, { passive: true });
+  window.addEventListener("hashchange", scheduleFlush, { passive: true });
+  window.addEventListener(
+    "pageshow",
+    (e) => {
+      if (e.persisted) scheduleFlush();
+    },
+    { passive: true }
+  );
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", scheduleFlush, { passive: true });
+    window.visualViewport.addEventListener("scroll", scheduleFlush, { passive: true });
+  }
+  window.addEventListener(
+    "orientationchange",
+    () => {
+      requestAnimationFrame(() => requestAnimationFrame(flushVisibleInViewport));
+    },
+    { passive: true }
+  );
+
+  let burst = 0;
+  const burstId = window.setInterval(() => {
+    flushVisibleInViewport();
+    if (++burst >= 14) window.clearInterval(burstId);
+  }, 200);
 })();
 
 (function () {
